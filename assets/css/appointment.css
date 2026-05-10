@@ -1,0 +1,108 @@
+/* === Book Now Button === */
+.appt-btn {
+    background: #0073aa;
+    color: #fff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.appt-btn:hover {
+    background: #005a87;
+}
+
+/* === Overlay === */
+.appt-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* === Modal === */
+.appt-modal {
+    background: #fff;
+    padding: 32px;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 480px;
+    position: relative;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+.appt-modal h2 {
+    margin: 0 0 24px;
+    font-size: 22px;
+}
+
+/* === Close button === */
+.appt-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    color: #555;
+}
+.appt-close:hover {
+    color: #000;
+}
+
+/* === Form fields === */
+.appt-field {
+    margin-bottom: 16px;
+}
+.appt-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.appt-field input,
+.appt-field select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+    background: #fff;
+}
+.appt-field input:focus,
+.appt-field select:focus {
+    outline: none;
+    border-color: #0073aa;
+}
+
+/* === Time row (hour / minute / AM-PM) === */
+.appt-time-row {
+    display: flex;
+    gap: 10px;
+}
+.appt-time-row select {
+    flex: 1;
+}
+
+/* === Messages === */
+.appt-message {
+    margin-bottom: 14px;
+    font-size: 14px;
+    min-height: 18px;
+}
+.appt-message.success { color: #3a8a3a; }
+.appt-message.error   { color: #cc0000; }
+
+/* === Submit button === */
+.appt-submit {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+}
